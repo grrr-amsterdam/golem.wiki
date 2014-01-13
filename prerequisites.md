@@ -10,6 +10,11 @@ An alias that points to *golem.php*
 $ alias g='php ~/Sites/golem/scripts/golem.php'
 ```
 
+# Ruby 1.9.x
+
+Install preferably through RVM.
+ 
+
 # Semver
 ```
 $ gem install semver
