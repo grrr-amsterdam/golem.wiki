@@ -14,6 +14,7 @@ $ g feature finish [my-feature-name]
 If you omit the feature name and currently reside within a feature branch, you will finish the current feature branch.
 
 
+
 ## Start a release
 These go live on staging before they are merged into master.
 
@@ -30,6 +31,9 @@ $ g release finish
 ```
 
 This finishes the release and merges it into master. Note that this is not necessary for live versions. Especially staging will often run a release branch instead of master.
+
+
+
 
 ## Start a hotfix
 
