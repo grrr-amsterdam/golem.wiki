@@ -21,3 +21,21 @@ By default, this will generate **~/.ssh/id_dsa** and **~/.ssh/id_dsa.pub**. Load
 1. Click your avatar, top right
 2. Click *Manage account*
 3. Find *SSH keys* in the menu on the left
+
+# Setting up the SSH agent
+
+When you deploy, you're forcing a Git checkout from the server. This server does not hold your SSH key and therefore cannot authenticate with Bitbucket.
+The solution for this is **SSH agent**. This forwards your key to the remote server. To the outside world, it's as if the private key is located on the server.
+
+To enable password-less deployment, we need to load the proper SSH private key file into your *ssh-agent*. Save yourself from typing passwords and add the following line to **~/.bash_profile**:
+```
+ssh-add ~/.ssh/id_rsa > /dev/null 2>&1
+```
+Where **id_rsa** is the name of the private key file you use to connect to the Grrr repository with.
+
+Make sure the servers you want to deploy to are mentioned in ~/.ssh/config on your local machine. The following example forwards the private keys in memory (put there by ssh-agent) to staging.example.com.
+
+file: ~/.ssh/config
+
+Host staging.example.com
+ForwardAgent yes
