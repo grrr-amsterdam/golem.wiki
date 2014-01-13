@@ -27,3 +27,13 @@ task :staging do
   set :branch, "develop"
 end
 ```
+
+Don't forget to build and distribute your assets!
+
+### Rolling back a deploy
+We all know that we never make mistakes at Grrr. But should an unfortunate day like that ever occur in the future, we have an instant undo function on our hands.
+```
+cd ~/Sites/my_little_pony_forum
+cap staging deploy:rollback
+```
+Warning: this cannot rollback the (spawned) database state, nor does it undo any of the asset distribution.
