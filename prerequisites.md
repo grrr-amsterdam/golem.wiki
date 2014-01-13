@@ -24,3 +24,7 @@ $ gem install semver
 ```
 $ brew install git-flow
 ```
+
+# Deployment prerequisites
+
+Deploying requires [another set of prerequisites](deployment-prerequisites)
