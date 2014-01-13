@@ -17,7 +17,7 @@ If you omit the feature name and currently reside within a feature branch, you w
 Start a new release. These go live on staging before they are merged into master.
 
 ```
-$ g release start
+$ g release start [major]
 ```
 
 This results in an increased 'minor' semantic version number; the middle number in the triplet (n.**n**.n).
