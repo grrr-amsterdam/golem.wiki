@@ -1,13 +1,16 @@
 # Feature branches
 Use this when you're starting your own feature, before it is merged into the develop branch.
+
 **g feature start** *feature-name*
 
 Finish the branch when it's ready to go live.
+
 **g feature finish**
 
 
 # Release branches
 Start a new release. These go live on staging before they are merged into master.
+
 **g release start**
 This results in an increased 'minor' semantic version number; the middle number in the triplet (n.**n**.n).
 
