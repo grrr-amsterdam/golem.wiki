@@ -3,7 +3,7 @@
 
 [Prerequisites](prerequisites)
 
-Building (soon)
+[Building a new project](building)
 
 [Releasing](releasing)
 
