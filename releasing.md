@@ -1,5 +1,5 @@
 # Creating a new release
-**g feature start *feature-name***
+**g feature start *feature\-name***
 
 Use this when you're building your own feature, before it is merged into the develop branch.
 
