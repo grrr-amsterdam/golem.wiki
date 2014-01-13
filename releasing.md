@@ -1,5 +1,5 @@
 # Feature branches
-Use this when you're starting your own feature, or to store any work in progress (may be pushed to the server).
+Use this when you're starting your own feature, or to store any work in progress (may be pushed back to Bitbucket if you want).
 
 ```
 $ g feature start my-feature-name
