@@ -49,9 +49,3 @@ This results in an increased 'patch' semantic version number; the last number in
 ```
 $ g hotfix finish
 ```
-
-
-
-## Prerequisites
-* semver (gem install semver)
-* an up to date golem master branch
