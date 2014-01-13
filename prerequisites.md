@@ -27,4 +27,4 @@ $ brew install git-flow
 
 # Deployment prerequisites
 
-Deploying requires [another set of prerequisites](deployment-prerequisites)
+Deploying requires [another set of prerequisites](deployment-prerequisites).
