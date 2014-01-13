@@ -1,11 +1,11 @@
-# Start a feature
+## Start a feature
 Use this when you're starting your own feature, or to store any work in progress (may be pushed back to Bitbucket if you want).
 
 ```
 $ g feature start my-feature-name
 ```
 
-# Finish a feature
+## Finish a feature
 Finish the branch when it's ready to be merged into the develop branch, and essentially to go live.
 
 ```
@@ -14,14 +14,16 @@ $ g feature finish [my-feature-name]
 If you omit the feature name and currently reside within a feature branch, you will finish the current feature branch.
 
 
-# Releases
-Start a new release. These go live on staging before they are merged into master.
+## Start a release
+These go live on staging before they are merged into master.
 
 ```
 $ g release start [major]
 ```
 
 Calling this without the *major* param (default) results in an increased *minor* semantic version number; the middle number in the triplet (n.**n**.n). When the *major* param is passed along, the first number is increased (**n**.n.n).
+
+## Finish the release
 
 ```
 $ g release finish
