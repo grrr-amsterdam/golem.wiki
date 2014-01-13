@@ -5,14 +5,13 @@ Use this when you're starting your own feature, or to store any work in progress
 $ g feature start my-feature-name
 ```
 
-## Finish a feature
+## Finish the feature
 Finish the branch when it's ready to be merged into the develop branch, and essentially to go live.
 
 ```
-$ g feature finish [my-feature-name]
+$ g feature finish
 ```
-If you omit the feature name and currently reside within a feature branch, you will finish the current feature branch.
-
+Finish the current feature branch.
 
 
 ## Start a release
