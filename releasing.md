@@ -31,7 +31,7 @@ $ g release finish
 
 This finishes the release and merges it into master. Note that this is not necessary for live versions. Especially staging will often run a release branch instead of master.
 
-# Hotfixes
+## Start a hotfix
 
 A hotfix branches off from master, and allows you to do some fixes that will be merged back into develop and master.
 
@@ -40,12 +40,14 @@ $ g hotfix start
 ```
 This results in an increased 'patch' semantic version number; the last number in the triplet (n.n.**n**).
 
+## Finish the hotfix
+
 ```
 $ g hotfix finish
 ```
 
 
 
-# Prerequisites
+## Prerequisites
 * semver (gem install semver)
 * an up to date golem master branch
