@@ -5,7 +5,7 @@ $ g clone git@code.grrr.nl:grrr/golem
 ```
 
 # Alias 'g'
-An alias that points to ***[golem-dir]/scripts/golem.php***
+An alias that points to **[golem-dir]/scripts/golem.php**
 
 # Semver
 ```
