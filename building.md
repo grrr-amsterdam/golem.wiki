@@ -2,7 +2,7 @@
 
 Setting up a new Garp project is easy. All you need is a Git repository you have access to.
 
-### running the build script
+### Running the build script
 ```
 $ g build my_fluffy_project [repo-url]
 ```
