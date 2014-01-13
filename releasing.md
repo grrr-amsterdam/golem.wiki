@@ -2,7 +2,7 @@
 Use this when you're starting your own feature, or to store any work in progress (may be pushed to the server).
 
 ```
-**g feature start** *feature-name*
+$ g feature start feature-name
 ```
 
 Finish the branch when it's ready to be merged into the develop branch, and essentially to go live.
