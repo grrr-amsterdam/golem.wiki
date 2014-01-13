@@ -20,7 +20,7 @@ Start a new release. These go live on staging before they are merged into master
 $ g release start [major]
 ```
 
-This results in an increased 'minor' semantic version number; the middle number in the triplet (n.**n**.n).
+Calling this without the 'major' param (default) results in an increased 'minor' semantic version number; the middle number in the triplet (n.**n**.n). When the 'major' param is passed along, the first number is increased (**n**.n.n).
 
 ```
 $ g release finish
