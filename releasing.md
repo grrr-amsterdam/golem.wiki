@@ -1,12 +1,11 @@
-# Features
+# Start a feature
 Use this when you're starting your own feature, or to store any work in progress (may be pushed back to Bitbucket if you want).
 
-### Start the feature
 ```
 $ g feature start my-feature-name
 ```
 
-### Finish the feature
+# Finish a feature
 Finish the branch when it's ready to be merged into the develop branch, and essentially to go live.
 
 ```
