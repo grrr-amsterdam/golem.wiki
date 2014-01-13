@@ -12,6 +12,10 @@ Once you’ve got it all set up, it’s really easy:
 cd ~/Sites/my_little_pony_forum
 cap staging deploy
 ```
+This will deploy your code to the *staging* server. If you replace integration by either *production* or *integration*, you will deploy to that server. Running this command will start Garp’s Capistrano deploy script. The script also runs database and cache processes. After it has finished successfully (meaning it doesn’t mention a rollback at the end), you should be able to see your latest and greatest code on the server you've specified.
+
+
+### Deploying another branch
 If you want to deploy a different branch than master, you can specify so in **/applications/configs/deploy.rb** in your project folder, specifying the **branch** parameter:
 ```
 #!ruby
