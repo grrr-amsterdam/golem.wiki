@@ -25,7 +25,7 @@ By default, this will generate **~/.ssh/id_dsa** and **~/.ssh/id_dsa.pub**. Load
 # Setting up the SSH agent
 
 When you deploy, you're forcing a Git checkout from the server. This server does not hold your SSH key and therefore cannot authenticate with Bitbucket.
-Because it's way past 1990, we don't want to type in passwords - so we need *ssh-agent*. This will forward your key to the remote server. To the outside world, it's as if the private key is located on the server.
+Because it's way past 1990, we don't want to type in passwords - so we need *ssh-agent*. This will forward your key to the remote server. To the repository, it's as if the private key is located on the server.
 
 To enable password-less deployment, we need to load the proper SSH private key file into *ssh-agent*. Save yourself from typing passwords and add the following line to **~/.bash_profile**:
 ```
