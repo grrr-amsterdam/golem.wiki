@@ -1,5 +1,3 @@
-For releasing
-
 We use the [Succesful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/) for storing and releasing our code.
 
 
