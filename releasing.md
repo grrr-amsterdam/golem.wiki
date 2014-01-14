@@ -26,6 +26,11 @@ $ g release start [major]
 
 Calling this without the *major* param (default) results in an increased *minor* semantic version number; the middle number in the triplet (n.**n**.n). When the *major* param is passed along, the first number is increased (**n**.n.n).
 
+## Deploying a release
+
+To deploy another branch than *master*, see [Deploying](http://code.grrr.nl/golem/wiki/deploying).
+
+
 ## Finish the release
 
 ```
