@@ -13,4 +13,5 @@ sh garp/scripts/push_changes.sh
 ```
 
 Note that we *always* use the master branch for subtrees. 
-Also note that any link to the original repository is severed. Files within the garp folder are considered part of the parent repo. This makes it a little harder to notice when you should push files back to the garp repository, but be wary of seeing the garp folder when checking git status.
+Also note that any link to the original repository is severed. Files within the garp folder are considered part of the parent repo. 
+This makes it a little harder to notice when you should push files back to the garp repository, so be wary of seeing the garp folder when checking git status.
