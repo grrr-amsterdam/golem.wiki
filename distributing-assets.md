@@ -1,0 +1,1 @@
+After you've built your CSS, JS and static images, you will have to distribute them if the designated environment is running S3. This is configured in **/application/configs/assets.ini**
