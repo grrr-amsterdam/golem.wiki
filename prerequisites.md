@@ -10,6 +10,12 @@ An alias that points to *golem.php*
 $ alias g='php ~/Sites/golem/scripts/golem.php'
 ```
 
+# Indicate this is a dev machine
+Add an entry to your ~/.bash_profile (and reload).
+```
+export APPLICATION_ENV=development
+```
+
 # Ruby < 3
 
 Install preferably through RVM.
