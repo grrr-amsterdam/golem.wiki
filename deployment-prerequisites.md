@@ -1,6 +1,6 @@
-# Ruby 1.9.x
+# Ruby < 3
 
-You need Ruby 1.9.x to deploy Garp 3 projects with Capistrano. Later Ruby versions will not work. [RVM](https://rvm.io/rvm/install) is highly recommended.
+You need a Ruby version lower than 3 (like 1.9.x) to deploy Garp 3 projects with Capistrano. Later Ruby versions will not work. [RVM](https://rvm.io/rvm/install) is highly recommended.
 
 # Installing the Capistrano client
 
