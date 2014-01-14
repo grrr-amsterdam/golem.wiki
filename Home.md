@@ -13,3 +13,5 @@
 [Distributing assets](distributing-assets)
 
 [Deploying](deploying)
+
+Synchronizing content (soon)
