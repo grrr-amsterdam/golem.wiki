@@ -15,3 +15,5 @@
 [Deploying](deploying)
 
 Synchronizing content (soon)
+
+[Subtrees]Working with subtrees
