@@ -16,7 +16,14 @@ This will deploy your code to the *staging* server. If you replace integration b
 
 
 ### Deploying another branch
-If you want to deploy a different branch than master, you can specify so in **/applications/configs/deploy.rb** in your project folder, specifying the **branch** parameter:
+If you want to deploy a different branch than master, you can either provide it as a commandline argument or configure it in a file.
+
+To provide it on the commandline:
+```
+$ cap staging deploy -s branch=my-branch
+```
+
+To configure it on a more permanent basis, do so in **/applications/configs/deploy.rb** in your project folder, specifying the **branch** parameter:
 ```
 #!ruby
 task :staging do
