@@ -10,7 +10,7 @@ An alias that points to *golem.php*
 $ alias g='php ~/Sites/golem/scripts/golem.php'
 ```
 
-# Ruby 1.9.x
+# Ruby < 3
 
 Install preferably through RVM.
  
