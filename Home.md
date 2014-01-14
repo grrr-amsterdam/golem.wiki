@@ -10,6 +10,6 @@
 ## During the project
 [Releasing](releasing)
 
-Distributing (soon)
+[Distributing](distributing)
 
 [Deploying](deploying)
