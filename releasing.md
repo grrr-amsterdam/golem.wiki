@@ -1,3 +1,8 @@
+For releasing
+
+We use the [Succesful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/) for storing and releasing our code.
+
+
 ## Start a feature
 Use this when you're starting your own feature, or to store any work in progress (may be pushed back to Bitbucket if you want).
 
