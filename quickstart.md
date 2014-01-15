@@ -6,7 +6,6 @@
 ```
 resources.db.params.dbname = my_project_name_d
 ```
-
 3. Make sure the Garp database user has access.
 ```
 User: garp_development
