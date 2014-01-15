@@ -2,12 +2,11 @@
 
 1. [Create a new project](project-build) or [checkout an existing one](project-checkout).
 
-2. Maak een database aan in Navicat of vergelijkbare db manager
-Noem de database projectnaam_dev
+2. Create a UTF-8 MySQL database and call it project name + "_d". The name has to match the **resources.db.params.dbname** setting in **/application/configs/db.ini** under *development*.
 
-3. Zorg ervoor dat de garp db user toegang heeft tot de database
-User: garp_development
-Pass: welovegarp
+3. Make sure the Garp database user has access.
+User: **garp_development**
+Pass: **welovegarp**
 
 4. Voor overige db credentials in
 Mochten er al gegevens zijn voor een production of staging omgeving, voer deze dan in onder:
