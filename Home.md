@@ -4,7 +4,7 @@
 [Prerequisites](prerequisites)
 
 ## At project start
-[Building a new project](building)
+[Quickstart: Starting a new project](quickstart)
 
 
 ## During the project
