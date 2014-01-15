@@ -11,11 +11,11 @@ resources.db.params.dbname = my_project_name_d
 User: garp_development
 Pass: welovegarp
 ```
-
-4. Voor overige db credentials in
-Mochten er al gegevens zijn voor een production of staging omgeving, voer deze dan in onder:
-application/configs/db.ini
-
+___________________________
+```
+Stuff below has to be cleaned up and translated!
+--david
+```
 5. Stel CDN in
 Om afbeeldingen te renderen in view dient de CDN goed ingesteld te zijn. Informeer bij David of er voor het project een S3 server is. Zo niet gebruik dan de lokale url (bijv. loc.projectnaam.nl)
 
