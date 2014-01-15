@@ -1,4 +1,4 @@
-# Quickstart: Starting a new project
+# Quickstart: Starting a project
 
 ## Code base
 [Create a new project](project-build) or [checkout an existing one](project-checkout).
