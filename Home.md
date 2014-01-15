@@ -16,4 +16,4 @@
 
 Synchronizing content (soon)
 
-[Working with subtrees](Subtrees)
+[Working with subtrees](subtrees)
