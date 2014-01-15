@@ -1,20 +1,20 @@
 # Quickstart: Starting a new project
 
 ## Code base
-- [Create a new project](project-build) or [checkout an existing one](project-checkout).
+[Create a new project](project-build) or [checkout an existing one](project-checkout).
 
 ## Database
-- Create a UTF-8 MySQL database and call it project name + "_d". The name has to match the setting in **/application/configs/db.ini** under *development*:
+Create a UTF-8 MySQL database and call it project name + "_d". The name has to match the setting in **/application/configs/db.ini** under *development*:
 ```
 resources.db.params.dbname = my_project_name_d
 ```
-- Make sure the Garp database user has access.
+Make sure the Garp database user has access.
 ```
 User: garp_development
 Pass: welovegarp
 ```
 ## Assets
-- Prepare the CDN. Make sure your asset files are distributed to S3:
+Prepare the CDN. Make sure your asset files are distributed to S3:
 ```
 $ g cdn distribute --to=development
 ```
