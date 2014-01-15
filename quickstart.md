@@ -1,9 +1,6 @@
 # Quickstart: Starting a new project
 
-1. [Create a new project](project-build) or checkout an existing one.
-
-1. Check het project uit met Golem
-golem checkout projectNaam
+1. [Create a new project](project-build) or [checkout an existing one](project-checkout).
 
 2. Maak een database aan in Navicat of vergelijkbare db manager
 Noem de database projectnaam_dev
