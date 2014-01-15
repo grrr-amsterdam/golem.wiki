@@ -8,11 +8,11 @@ Create a UTF-8 MySQL database and call it *project name* + "_d". The name has to
 ```
 resources.db.params.dbname = my_project_name_d
 ```
-Make sure the Garp database user has access.
-```
-User: garp_development
-Pass: welovegarp
-```
+In your MySQL client, allow the Garp database user access to the database.
+
+- User: **garp_development**
+- Pass: **welovegarp**
+
 ## Assets
 Prepare the CDN. Make sure your asset files are distributed to S3:
 ```
