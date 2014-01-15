@@ -1,13 +1,34 @@
-# Building a new project
+# Quickstart: Starting a new project
 
-Setting up a new Garp project is easy. All you need is a Git repository you have access to.
+1. [Create a new project](project-build) or checkout an existing one.
 
-### Running the build script
-```
-$ g build my_fluffy_project [repo-url]
-```
-This will create the folder *my_fluffy_project* and create a fresh Garp checkout in it.
+1. Check het project uit met Golem
+golem checkout projectNaam
 
-The repository used will be **git@code.grrr.nl:grrr/my_fluffy_project** - if this is not what you intended, specify the repo as the second parameter.
+2. Maak een database aan in Navicat of vergelijkbare db manager
+Noem de database projectnaam_dev
 
-Note that new projects get most of their defaults from the [garp_scaffold](https://bitbucket.org/grrr/garp_scaffold) Git repository. Try to keep that folder up-to-date with useful new additions.
+3. Zorg ervoor dat de garp db user toegang heeft tot de database
+User: garp_development
+Pass: welovegarp
+
+4. Voor overige db credentials in
+Mochten er al gegevens zijn voor een production of staging omgeving, voer deze dan in onder:
+application/configs/db.ini
+
+5. Stel CDN in
+Om afbeeldingen te renderen in view dient de CDN goed ingesteld te zijn. Informeer bij David of er voor het project een S3 server is. Zo niet gebruik dan de lokale url (bijv. loc.projectnaam.nl)
+
+6. Routes
+
+7. Controller actions
+
+8. Views
+
+9. Snippets creeëren
+snippets.ini
+
+10. Spawner
+Zie ook de Spawner manual
+11. Image scaling templates
+$this->image()->render($datatype->image_id, ‘render_template);
