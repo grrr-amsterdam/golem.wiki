@@ -9,8 +9,8 @@ resources.db.params.dbname = my_project_name_d
 
 3. Make sure the Garp database user has access.
 ```
-User: **garp_development**
-Pass: **welovegarp**
+User: garp_development
+Pass: welovegarp
 ```
 
 4. Voor overige db credentials in
