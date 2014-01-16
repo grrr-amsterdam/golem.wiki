@@ -12,7 +12,7 @@ See the [Prerequisites](prerequisites) to get started.
 
 
 ## During the project
-[Releasing](releasing) with Git
+[Versioning](versioning) with Git
 
 [Distributing assets](distributing-assets)
 
