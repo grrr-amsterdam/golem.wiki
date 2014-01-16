@@ -4,8 +4,10 @@
 [Create a new project](project-build) or [checkout an existing one](project-checkout).
 
 ## 2. Database
-Create a UTF-8 MySQL database and call it *project name* + "_d". The name has to match the setting in `/application/configs/db.ini` under `[development]`:
+Create a UTF-8 MySQL database and call it *project name* + "_d". The name has to match the setting in `/application/configs/db.ini`:
 ```
+[development]
+...
 resources.db.params.dbname = my_project_name_d
 ```
 In your MySQL client, allow the Garp database user access to the database.
