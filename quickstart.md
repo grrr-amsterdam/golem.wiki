@@ -38,7 +38,7 @@ $ g snippet create from file
 [Spawn](http://code.grrr.nl/garp3/wiki/spawn) your models.
 
 ## 9. Images
-Set the necessary image scaling templates in `/application/configs/assets.ini`, in the same fashion as the `cms_list` and `cms_preview` templates are already defined. After clearing your cache, you can use the scaling template when rendering an image in a view:
+Set the necessary image scaling templates in `/application/configs/assets.ini`, in the same fashion as the `cms_list` and `cms_preview` templates already defined. After clearing your cache, you can use the scaling template when rendering an image in a view:
 ```
 <?php
 $this->image()->render($datatype->image_id, 'my_scaling_template');
