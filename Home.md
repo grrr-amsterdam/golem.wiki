@@ -20,4 +20,4 @@ See the [Prerequisites](prerequisites) to get started.
 
 Synchronizing content (soon)
 
-[Working with Git subtrees](subtrees) for reusing Garp modifications
+[Working with Git subtrees](subtrees) for reusing Garp modifications (and others)
