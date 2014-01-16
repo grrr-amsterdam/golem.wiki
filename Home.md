@@ -3,7 +3,9 @@
 These docs are about workstation based actions around Garp projects. For code documentation, see the [Garp 3 docs](http://code.grrr.nl/garp3/wiki).
 
 
-[Prerequisites](prerequisites)
+## Before using Golem
+See the [Prerequisites](prerequisites) to get started.
+
 
 ## At project start
 [Quickstart: Starting a project](quickstart)
