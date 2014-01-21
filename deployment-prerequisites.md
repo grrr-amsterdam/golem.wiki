@@ -33,6 +33,8 @@ ssh-add ~/.ssh/id_rsa > /dev/null 2>&1
 ```
 Where **id_rsa** is the name of the private key file you use to connect to the Grrr repository with.
 
+# Setting up key forwarding
+
 Make sure the servers you want to deploy to are mentioned in **~/.ssh/config** on your local machine. The following example forwards the private keys in memory (put there by ssh-agent) to *staging.example.com* and *\*.puffy-dragons.com*.
 ```
 Host staging.example.com
