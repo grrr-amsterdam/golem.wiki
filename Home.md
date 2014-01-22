@@ -23,3 +23,6 @@ See the [Prerequisites](prerequisites) to get started.
 Synchronizing content (soon)
 
 [Working with Git subtrees](subtrees) for reusing Garp modifications (and others)
+
+## Working with Golem
+[Using Golem CLI commands](golem-cli-basics)
