@@ -28,4 +28,6 @@ You can silence Golem (for instance when you run Golem within another process on
 g cache clear --quiet
 ```
 
-This'll mute all output *except for errors*.
+This'll mute all output **except for errors**.
+Note that the quiet flag is in beta! It will silence `Garp_Cli::lineOut()`, but some commands sneakily produce output without using the `Garp_Cli::lineOut()` method and will therefore not be silenced. 
+These might be refactored in the future.
