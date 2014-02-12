@@ -18,7 +18,7 @@ See the [Prerequisites](prerequisites) to get started.
 
 [Installing dependencies with Bower](installing-dependencies-with-bower)
 
-[Running tasks with Grunt](grunt)
+[Running tasks with Grunt](running-tasks-with-grunt)
 
 [Distributing assets](distributing-assets)
 
