@@ -16,6 +16,10 @@ See the [Prerequisites](prerequisites) to get started.
 ## During the project
 [Versioning](versioning) with Git
 
+[Installing depencies with Bower](bower)
+
+[Running tasks with Grunt](grunt)
+
 [Distributing assets](distributing-assets)
 
 [Deploying](deploying)
