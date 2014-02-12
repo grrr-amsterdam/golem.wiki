@@ -9,6 +9,7 @@ Grunt is a javascript task runner. What this means is that it can do all sorts o
 
 Run grunt development
 
+
 `grunt development`
 
 ['bower', 'copy', 'bower_concat', 'modernizr', 'jshint', 'documentWritify:dev', 'sass:dev', 'autoprefixer:dev']
@@ -21,6 +22,7 @@ Run grunt development
 6. Creates a file which writes all javascript files to the DOM dynamically so the html doesn't need updating when depencies are added
 7. Runs sass compilation
 8. Runs autoprefixer to add vender prefixes where necessary
+
 
 `grunt production`
 
@@ -41,9 +43,11 @@ Run grunt development
 
 * May produce a warning when jQuery is not used, this is expected behaviour and safe to ignore
 
+
 `grunt icons`
 
 Generate an icon font as well as selectors for usage
+
 
 `grunt images`
 
