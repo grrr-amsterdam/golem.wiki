@@ -6,7 +6,7 @@ Javascript dependencies are installed through [Bower](https://github.com/bower/b
 
 `bower install jquery --save-dev`
 
-The --save-dev part is important. This makes sure that the dependency reference is added to bower.json. When a coworker runs bower install, bower looks in this file to see what it needs to install.
+The --save-dev part is important. This makes sure that the dependency reference is added to bower.json. When a coworker runs bower install, Bower looks in this file to see what it needs to install.
 
 You can also install specific versions. If we need to support IE8 with jQuery for instance, jQuery 2 won't work. Instead, we can install an earlier version like so:
 
@@ -20,4 +20,4 @@ Note that you don't need to supply a version number when uninstalling.
 
 ## Notes
 
-Bower is only used for installing and uninstalling dependencies, the rest of the bower workflow is managed by Grunt.
+Bower is only used for installing and uninstalling dependencies, the rest of the Bower workflow is managed by Grunt.
