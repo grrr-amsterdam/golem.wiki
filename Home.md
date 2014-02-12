@@ -16,7 +16,7 @@ See the [Prerequisites](prerequisites) to get started.
 ## During the project
 [Versioning](versioning) with Git
 
-[Installing depencies with Bower](installing-dependencies-with-bower)
+[Installing dependencies with Bower](installing-dependencies-with-bower)
 
 [Running tasks with Grunt](grunt)
 
