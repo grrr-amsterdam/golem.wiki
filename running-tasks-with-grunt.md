@@ -26,7 +26,7 @@ Run grunt development
 
 `grunt production`
 
-['clean:prod', 'bower', 'copy', 'bower_concat', 'modernizr', 'jshint', 'uglify:prod', 'sass:prod', 'autoprefixer:prod', 'cssmin:prod', 'imagemin:compress', 'tinypng:compress']
+['clean:prod', 'bower', 'copy', 'bower_concat', 'modernizr', 'jshint', 'uglify:prod', 'removelogging', 'sass:prod', 'autoprefixer:prod', 'cssmin:prod', 'imagemin:compress', 'tinypng:compress']
 
 1. Cleans out js and css build folders so no legacy files are left behind
 2. Runs bower install, depencies should already be installed during development, but make sure just in case
@@ -35,11 +35,12 @@ Run grunt development
 5. Runs modernizr task to automatically determine which tests are necessary, writes resulting file to dev build folder
 6. Runs jshint to validate javascript
 7. Minify javscript and concatenate libs.js with main.js
-8. Runs sass compilation
-9. Runs autoprefixer to add vender prefixes where necessary
-10. Minify css
-11. Compress jpg and gif images used for css
-12. Compress png images used for css
+8. Remove all console and alert instances
+9. Runs sass compilation
+10. Runs autoprefixer to add vender prefixes where necessary
+11. Minify css
+12. Compress jpg and gif images used for css
+13. Compress png images used for css
 
 * May produce a warning when jQuery is not used, this is expected behaviour and safe to ignore
 
