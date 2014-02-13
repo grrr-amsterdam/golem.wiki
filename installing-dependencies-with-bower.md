@@ -2,6 +2,13 @@
 
 Javascript dependencies are installed through [Bower](https://github.com/bower/bower) into a bower_components folder in the root of the project. No manual handling of installed dependencies is necessary, everything is automated within Grunt.
 
+## Installation
+
+Install Bower on your system globally:
+`npm install -g bower`
+
+The -g flag installs Bower to the node_modules folder in your home directory. This prevents you from having to install it for every project.
+
 ## Basic usage
 
 `bower install jquery --save-dev`
