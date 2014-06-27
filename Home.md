@@ -30,3 +30,6 @@ Synchronizing content (soon)
 
 ## Working with Golem
 [Using Golem CLI commands](golem-cli-basics)
+
+## Miscellaneous commands
+[SSH](golem-cli-ssh)
