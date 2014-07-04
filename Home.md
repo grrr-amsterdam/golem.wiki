@@ -18,6 +18,8 @@ See the [Prerequisites](prerequisites) to get started.
 
 [Installing dependencies with Bower](installing-dependencies-with-bower)
 
+[Recommended javascript plugins](recommended-javascript-plugins)
+
 [Running tasks with Grunt](running-tasks-with-grunt)
 
 [Distributing assets](distributing-assets)
