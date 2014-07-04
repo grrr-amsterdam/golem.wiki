@@ -21,6 +21,7 @@ Hides the navigation when you scroll down, and makes it reappear when you scroll
 - Comes with AngularJS directive
 - Plain javascript implementation
 - Optional pixel offset before making the header reappear
+- Used in Mystery Land
 
 ## MomentJS ##
 Parse, validate, manipulate, and display dates in javascript.
