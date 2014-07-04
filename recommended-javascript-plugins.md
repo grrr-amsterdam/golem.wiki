@@ -2,8 +2,6 @@
 
 This is a list with interesting front-end plugins. Before adding a new plugin please check if there's an existing plugin that does the same thing. Vanilla javascript is preferred over jQuery.
 
-- [Datepair.js](#datepairjs)
-
 ## Datepair.js
 Date- and timepicker functionality without jQuery UI or jQUery. Inspired by Google Calendar
 
