@@ -29,6 +29,7 @@ Parse, validate, manipulate, and display dates in javascript.
 
 ### Info ###
 - Used in Melkweg
+- Uses require.js to load language packs. If you want to use Dutch dates but don't include require.js in the project you'll likely get an error. In Melkweg I circumvented this by blatantly hacking the moment.js source. Take a look at moment.nl.js in Melkweg. // Harmen
 
 ## PourOver ##
 PourOver is a library for simple, fast filtering and sorting of large collections -- think 100,000s of items -- in the browser. It allows you to build data-exploration apps and archives that run at 60fps, that don't have to to wait for a database call to render query results.
