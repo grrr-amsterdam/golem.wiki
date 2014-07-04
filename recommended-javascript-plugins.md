@@ -1,3 +1,5 @@
+# Recommended javascript plugins #
+
 This is a list with interesting front-end plugins. Before adding a new plugin please check if there's an existing plugin that does the same thing. Vanilla javascript is preferred over jQuery.
 
 ## Datepair.js ##
