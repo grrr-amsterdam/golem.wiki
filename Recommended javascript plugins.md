@@ -11,6 +11,7 @@ Date- and timepicker functionality without jQuery UI or jQUery. Inspired by Goog
 
 ## Headroom.js ##
 Hides the navigation when you scroll down, and makes it reappear when you scroll up.
+
 [https://github.com/WickyNilliams/headroom.js](https://github.com/WickyNilliams/headroom.js)
 
 ### Info ###
