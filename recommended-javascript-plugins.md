@@ -23,6 +23,14 @@ Hides the navigation when you scroll down, and makes it reappear when you scroll
 - Optional pixel offset before making the header reappear
 - Used in Mystery Land
 
+## Lodash ##
+A utility library delivering consistency, customization, performance, & extras.
+
+[https://github.com/lodash/lodash/](https://github.com/lodash/lodash/)
+
+### Info ###
+- Is apparently quickly replacing UnderscoreJS
+
 ## MomentJS ##
 Parse, validate, manipulate, and display dates in javascript.
 
@@ -40,7 +48,16 @@ PourOver is a library for simple, fast filtering and sorting of large collection
 ### Info ###
 - Dependent on UnderscoreJS
 
+## Steady.js ##
+A module to do some logic on the `onscroll` event without performance regressions in a @media-query like conditions.
+
+[https://github.com/lafikl/steady.js](https://github.com/lafikl/steady.js)
+
+### Info ###
+- Can handle conditions, such as 'only active between 100 and 400 pixels', or 'only active above 400px wide'.
+
 ## UnderscoreJS ##
+**Note: It might be better to use Lodash, according to the interwebs.**
 Underscore.js is a utility-belt library for JavaScript that provides support for the usual functional suspects (each, map, reduce, filter...) without extending any core JavaScript objects.
 
 [http://underscorejs.org/](http://underscorejs.org/)
