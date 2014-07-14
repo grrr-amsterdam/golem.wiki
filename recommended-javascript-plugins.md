@@ -7,7 +7,7 @@ Date- and timepicker functionality without jQuery UI or jQUery. Inspired by Goog
 
 [https://github.com/jonthornton/Datepair.js](https://github.com/jonthornton/Datepair.js)
 
-**Info**
+### Info ###
 - Install via `bower install datepair.js`
 - Plain javascript implementation
 
