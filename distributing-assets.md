@@ -12,7 +12,6 @@ If you want to distribute specific assets, you can add it to the command; the st
 ```
 $ g cdn distribute --to=staging block-bg.jpg
 ```
-or:
 ```
 $ g cdn distribute --to=staging block
 ```
