@@ -5,6 +5,7 @@
 As practiced in the Melkweg site.
 
 Current JS-interval solution:
+
 * Make sure GTM is called, and Google Analytics by GTM
 * Embed GCX provider ('GoogleAbTesting'), by HGJ (see Melkweg)
 * Configure the provider with the Google Content Experiments ID (see Analytics setup)
@@ -18,9 +19,10 @@ Future (ideal?) non-interval solution:
 (...Harmen?)
 
 ### Option C: Backend-route, with redirects ###
-- Create variation view with ?v=b (either in view or controller)
-- Embed Google Content Experiments code on original + variation page
-- The embed will now redirect some users to the variation page
+
+* Create variation view with ?v=b (either in view or controller)
+* Embed Google Content Experiments code on original + variation page
+* The embed will now redirect some users to the variation page
 
 
 # Step 2: For all types of sites
