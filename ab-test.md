@@ -5,13 +5,13 @@
 As practiced in the Melkweg site.
 
 Current JS-interval solution:
-- Make sure GTM is called, and Google Analytics by GTM
-- Embed GCX provider ('GoogleAbTesting'), by HGJ (see Melkweg)
-- Configure the provider with the Google Content Experiments ID (see Analytics setup)
-- Create an element for each variation, add variation directive to it
+* Make sure GTM is called, and Google Analytics by GTM
+* Embed GCX provider ('GoogleAbTesting'), by HGJ (see Melkweg)
+* Configure the provider with the Google Content Experiments ID (see Analytics setup)
+* Create an element for each variation, add variation directive to it
 (-> add example from MW)
 Future (ideal?) non-interval solution:
-- (to be researched...)
+* (to be researched...)
 
 
 ### Option B: Frontend-driven, without redirects ###
@@ -25,6 +25,6 @@ Future (ideal?) non-interval solution:
 
 # Step 2: For all types of sites
 (...David)
-- Set a canonical url reference in html
-- Split up the audience
-- Analyze
+* Set a canonical url reference in html
+* Split up the audience
+* Analyze
