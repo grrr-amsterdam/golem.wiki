@@ -26,7 +26,9 @@ Future (ideal?) non-interval solution:
 
 
 # Step 2: For all types of sites
+
 (...David)
+
 * Set a canonical url reference in html
 * Split up the audience
 * Analyze
