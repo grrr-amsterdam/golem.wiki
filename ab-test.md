@@ -1,6 +1,10 @@
 # Setting up an A/B test #
 
-## Step 1: Preparing your app for an A/B test ##
+## Step 1: Preparing your app ##
+
+## Step 2: Preparing your specific type of app ##
+
+* Set a canonical url reference in html
 ### Option A: Frontend-driven without redirects (for Angular) ###
 As practiced in the Melkweg site.
 
@@ -29,6 +33,5 @@ Future (ideal?) non-interval solution:
 
 (...David)
 
-* Set a canonical url reference in html
 * Split up the audience
 * Analyze
