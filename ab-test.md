@@ -2,9 +2,23 @@
 
 ## Step 1: Preparing your app ##
 
+* Set a canonical url reference in html
+
+It’s a good idea to still indicate the actual url of the alternative page refers to the original one. To achieve this, we should add the following to the layout, in the <head> section.
+
+file: `/application/modules/default/views/layouts/layout.phtml`
+```
+<?php if(isset($this->canonicalUrl)): ?>
+	<link rel="canonical" href="<?php
+echo $this->baseUrl($this->canonicalUrl);
+?>"></link>
+<?php endif; ?>
+```
+
+We’re using the canonicalUrl variable here, that we’ve just added in the controller action.
+
 ## Step 2: Preparing your specific type of app ##
 
-* Set a canonical url reference in html
 ### Option A: Frontend-driven without redirects (for Angular) ###
 As practiced in the Melkweg site.
 
