@@ -31,7 +31,11 @@ Future (ideal?) non-interval solution:
 
 # Step 2: For all types of sites
 
-(...David)
 
-* Split up the audience
-* Analyze
+1. Set up a new experiment under Behavior / Experiments.
+2. Configure the first url: insert an example of a url of this type. This url is not the only one the experiment will be ran on, instead all the pages that include the Google Experiments Code will be included in the experiment.
+3. Configure the second url: choose 'relative' as type, and use '?v=b' as value.
+4. Ignore all warnings about non-existing codes to be embedded (these warnings give really unreliable feedback) and start the experiment.
+
+Also see:
+http://support.google.com/analytics/bin/answer.py?hl=en&answer=1745216
