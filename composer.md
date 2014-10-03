@@ -27,12 +27,15 @@ Or, if you need sudo:
 $ sudo /usr/local/bin/composer.phar [command]
 ```
 
+# Packages #
+Find lots of packages:
+
+https://packagist.org/search/
+
+
 # Dependencies (sometimes you need them specifically) #
 ```
 $ composer update --prefer-dist
 $ composer install --prefer-dist
 ```
 (The --prefer-dist parameter makes sure you're downloading zipped files, which speeds it up)
-
-# Packages #
-https://packagist.org/search/
