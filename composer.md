@@ -1,0 +1,38 @@
+*Composer* is a PHP package manager.
+
+# Installing #
+Installing through homebrew doesn't work properly at the time of writing, so do it manually:
+```
+$ curl -sS https://getcomposer.org/installer | php
+$ mv composer.phar /usr/local/bin
+```
+
+## Environment variables ##
+Make sure `/usr/local/bin` is in your PATH environment variable.
+
+Also, put `./vendor/bin` in your PATH. So you can run the locally installed packages directly.
+
+
+## Alias ##
+Put this in `~/.bash_profile`:
+alias "composer"="/usr/local/bin/composer.phar"
+
+
+# Run it #
+```
+$ composer [command]
+```
+Or, if you need sudo:
+```
+$ sudo /usr/local/bin/composer.phar [command]
+```
+
+# Dependencies (sometimes you need them specifically) #
+```
+$ composer update --prefer-dist
+$ composer install --prefer-dist
+```
+(The --prefer-dist parameter makes sure you're downloading zipped files, which speeds it up)
+
+# Packages #
+https://packagist.org/search/
