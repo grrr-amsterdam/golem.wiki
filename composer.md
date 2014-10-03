@@ -35,7 +35,8 @@ Find lots of packages:
 https://packagist.org/search/
 
 
-# Dependencies (sometimes you need them specifically) #
+# Dependencies #
+Sometimes you need to fetch them specifically.
 ```
 $ composer update --prefer-dist
 $ composer install --prefer-dist
