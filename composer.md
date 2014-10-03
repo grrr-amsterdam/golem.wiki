@@ -1,4 +1,4 @@
-*Composer* is a PHP package manager.
+*[Composer](https://getcomposer.org)* is a PHP package manager.
 
 # Installing #
 Installing through homebrew doesn't work properly at the time of writing, so do it manually:
@@ -19,6 +19,7 @@ alias "composer"="/usr/local/bin/composer.phar"
 
 
 # Run it #
+After you create a `composer.json`, you can run the manager:
 ```
 $ composer [command]
 ```
