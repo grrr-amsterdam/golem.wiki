@@ -10,13 +10,14 @@ $ mv composer.phar /usr/local/bin
 ## Environment variables ##
 Make sure `/usr/local/bin` is in your PATH environment variable.
 
-Also, put `./vendor/bin` in your PATH. So you can run the locally installed packages directly.
+Also, add `./vendor/bin` to your PATH. So you can run the locally installed packages directly.
 
 
 ## Alias ##
-Put this in `~/.bash_profile`:
+Add this to `~/.bash_profile`:
+```
 alias "composer"="/usr/local/bin/composer.phar"
-
+```
 
 # Run it #
 After you create a `composer.json`, you can run the manager:
