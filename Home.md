@@ -31,6 +31,10 @@ See the [Prerequisites](prerequisites) to get started.
 [Running tasks with Grunt](running-tasks-with-grunt)
 
 
+### Backend
+[Composer](composer)
+[Installing PHP Unit](installing-php-unit)
+
 ### Syncing and distributing code and assets
 [Distributing assets](distributing-assets)
 
