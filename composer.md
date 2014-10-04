@@ -36,7 +36,7 @@ https://packagist.org/search/
 
 
 # Dependencies #
-Sometimes you need to fetch them specifically.
+Occasionally, you'll need to fetch them specifically.
 ```
 $ composer update --prefer-dist
 $ composer install --prefer-dist
