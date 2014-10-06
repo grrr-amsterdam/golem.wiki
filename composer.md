@@ -19,6 +19,13 @@ Add this to `~/.bash_profile`:
 alias "composer"="/usr/local/bin/composer.phar"
 ```
 
+# Daily use #
+```
+$ composer update
+$ composer install
+```
+
+
 # Run it #
 After you create a `composer.json`, you can run the manager:
 ```
