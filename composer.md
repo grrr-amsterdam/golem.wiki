@@ -42,10 +42,7 @@ Find lots of packages:
 https://packagist.org/search/
 
 
-# Dependencies #
-Occasionally, you'll need to fetch them specifically.
-```
-$ composer update --prefer-dist
-$ composer install --prefer-dist
-```
-(The --prefer-dist parameter makes sure you're downloading zipped files, which speeds it up)
+# Commiting
+Grrr protocol:
+Everything that should be in the runtime (on a web server, necessary for the 'gombal') should be placed under "require" in composer.json.
+Everything that is only necessary for development on the project should be placed in "require-dev". Also, the package should be added to .gitignore, for instance "vendor/phpunit"
