@@ -42,7 +42,7 @@ Find lots of packages:
 https://packagist.org/search/
 
 
-# Ådding a package
+# Adding a package
 Add it to `composer.json`, and put it under `require` or `require-dev`.
 Everything that should be in the runtime (on a web server, necessary for the 'gombal') should be placed under `require` in `composer.json`.
 Everything that is only necessary for development / debugging / etcetera on the project should be placed in `require-dev`.
