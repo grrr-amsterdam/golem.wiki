@@ -44,5 +44,5 @@ https://packagist.org/search/
 
 # Commiting
 Grrr protocol:
-Everything that should be in the runtime (on a web server, necessary for the 'gombal') should be placed under "require" in composer.json.
-Everything that is only necessary for development on the project should be placed in "require-dev". Also, the package should be added to .gitignore, for instance "vendor/phpunit"
+Everything that should be in the runtime (on a web server, necessary for the 'gombal') should be placed under `require` in `composer.json`.
+Everything that is only necessary for development on the project should be placed in `require-dev`. Also, the package should be added to `.gitignore`, for instance `vendor/phpunit`
