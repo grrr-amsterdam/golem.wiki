@@ -7,6 +7,14 @@ $ g cdn distribute --to=staging
 The *staging* parameter above could also be **development**, **production** or **integration**.
 Be careful to specify the correct environment, otherwise you'll have to roll it back to prevent code vs code conflicts.
 
+## Distribute last modified assets (default), or all
+By default, only the recently modified assets will be distributed.
+This will not be enough for the first time distributing. In that case, add the **since** parameter:
+```
+$ g cdn distribute --to=staging --since=forever
+```
+Next to **forever**, you can also specify a date.
+
 ## Distributing specific assets or folders
 If you want to distribute specific assets, you can add it to the command; the string will match all folders or files. 
 ```
