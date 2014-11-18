@@ -44,3 +44,6 @@ cd ~/Sites/my_little_pony_forum
 cap staging deploy:rollback
 ```
 Warning: this cannot rollback the (spawned) database state, nor does it undo any of the asset distribution.
+
+### Updating a project from Capistrano 2 to Capistrano 3
+[Updating Capistrano](https://docs.google.com/a/grrr.nl/document/d/1cCcdMEjRGYILAaFTKfZy6Oe39x5qH_D6qhBUSXR5NlA)
