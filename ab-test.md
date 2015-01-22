@@ -38,6 +38,7 @@ As practiced in the Melkweg site.
 See Google's own documentation here: https://developers.google.com/analytics/solutions/experiments-client-side   
 
 Basically it comes down to:
+
 * Load Google cxApi with your experiment id in the query string
 * Ask the API for the variation
 * Do something with this variation (hide/show content, etc.)
