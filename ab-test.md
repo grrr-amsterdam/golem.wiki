@@ -35,7 +35,7 @@ As practiced in the Melkweg site.
 
 
 ### Option B: Frontend-driven, without redirects ###
-See Google own documentation here: https://developers.google.com/analytics/solutions/experiments-client-side   
+See Google's own documentation here: https://developers.google.com/analytics/solutions/experiments-client-side   
 
 Basically it comes down to:
 * Load Google cxApi with your experiment id in the query string
