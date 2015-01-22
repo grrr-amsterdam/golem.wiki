@@ -22,19 +22,25 @@ We’re using the canonicalUrl variable here, that we’ve just added in the con
 ### Option A: Frontend-driven without redirects (for Angular) ###
 As practiced in the Melkweg site.
 
-Current JS-interval solution:
+* Make sure GTM is called, and Google Analytics by GTM (see also [Angularytics](http://luisfarzati.github.io/angulartics/) for a decent Google Analytics implementation in Angular)
+* Grab our own `googleAbTesting` Angular module off Github: https://github.com/grrr-amsterdam/angular-google-abtesting
+* Configure the provider with the Google Content Experiments ID 
+* Create an element for each variation, add variation directive to it:
 
-* Make sure GTM is called, and Google Analytics by GTM
-* Embed GCX provider ('GoogleAbTesting'), by HGJ (see Melkweg)
-* Configure the provider with the Google Content Experiments ID (see Analytics setup)
-* Create an element for each variation, add variation directive to it
-(-> add example from MW)
-Future (ideal?) non-interval solution:
-* (to be researched...)
+```
+	<h1 variation="0">Welcome to my personal homepage</h1>
+	<h1 variation="1">I created a homepage and you're not going to believe what happened next!!</h1>
+	<h1 variation="2">Free iPod!</h1>
+```
 
 
 ### Option B: Frontend-driven, without redirects ###
-(...Harmen?)
+See Google own documentation here: https://developers.google.com/analytics/solutions/experiments-client-side   
+
+Basically it comes down to:
+* Load Google cxApi with your experiment id in the query string
+* Ask the API for the variation
+* Do something with this variation (hide/show content, etc.)
 
 ### Option C: Backend-route, with redirects ###
 
