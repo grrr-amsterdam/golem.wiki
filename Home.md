@@ -2,7 +2,7 @@
 
 These docs are about workstation based actions around Garp projects.
 
-For code documentation, see the [Garp 3 docs](http://code.grrr.nl/garp3/wiki).
+For code documentation, see the [Garp 3 docs](https://github.com/grrr-amsterdam/garp3/wiki).
 
 
 ## Before using Golem
