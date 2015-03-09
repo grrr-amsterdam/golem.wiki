@@ -25,5 +25,11 @@ $ g cdn distribute --to=staging block
 ```
 Note: **block** will match **block-bg.jpg**, as well as folders called **block** (including their contents).
 
+## Setting CORS headers
+Use the following command to allow cross origin requests from the main domain to the CDN. 
+```
+$ g s3 setCors --e=[ENVIRONMENT]
+```
+
 ## Rolling back
 Roll assets back by checking out the master branch (or the one running on the harmed server), building and distributing again to correct it.
