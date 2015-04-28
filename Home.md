@@ -28,7 +28,7 @@ See the [Prerequisites](prerequisites) to get started.
 
 [Recommended javascript plugins](recommended-javascript-plugins)
 
-[Running tasks with Grunt](running-tasks-with-grunt)
+[Running tasks with Gulp](running-tasks-with-gulp)
 
 
 ### Backend
