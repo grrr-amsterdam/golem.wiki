@@ -6,21 +6,26 @@ Before you can run Gulp, so have to have `node_modules/.bin` in the $PATH of you
 
 ```export PATH=node_modules/.bin:$PATH```
 
+Now you're all set to run gulp, party on!
+
 _Note: gulp can only be run from the root directory of a project._
 
-## Various commands
+## Running Gulp
 
-`gulp`
+You can run the default task by running `gulp` in the root of a project.
 
-Run `gulp --e=development`
+### Creating environment specific builds
 
+You can create different builds for different environments, by using the `--e` parameter like so:
 
 `gulp --e=[ENVIRONMENT]`
 
 Run gulp for `development|staging|production`. Make sure you pick the right environment for the build you need, because this changes stuff like the CDN that is used, and whether or not the css and JavaScript are minified.
 
-`gulp watch`
+### Serving a site and live reload
 
-This command watches your files and uses Browser Sync to serve the site. When you save something in your editor, it automatically refreshes the page or live injects your styles.
+The `gulp watch` command watches your files and uses Browser Sync to serve the site. When you save something in your editor, it automatically refreshes the page or live injects your styles.
 
-An advantage of this method is that it allows you to access the site from a different device, by browsing to the IP address of your computer, followed by the port Browser Sync uses. For example: `http://192.168.1.31:3000`.
+Another advantage of this method, is that it allows you to access the site from a different device. You can do so by browsing to the IP address of your development computer, followed by the port Browser Sync uses (it will tell you on the command line).
+
+For example: `http://192.168.1.31:3000`
