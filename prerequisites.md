@@ -23,7 +23,7 @@ Install preferably through RVM.
 
 # Homebrew Packages
 ``` 
-$ npm install -g gulp
+$ npm install -g gulp-cli
 $ npm install -g browser-sync
 ```
 
