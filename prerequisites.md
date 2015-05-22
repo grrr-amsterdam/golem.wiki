@@ -22,8 +22,10 @@ Install preferably through RVM.
 
 # Paths
 Make sure these are in your path:
-`./node_modules/.bin`
-`./vendor/bin`
+```
+./node_modules/.bin
+./vendor/bin
+```
 
 # Node Packages
 Every site should be self-contained.
