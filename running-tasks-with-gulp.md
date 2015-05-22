@@ -16,7 +16,7 @@ Run `gulp --e=development`
 
 `gulp --e=[ENVIRONMENT]`
 
-Run gulp for `development|staging|production`. Make sure you pick the right environment for the build you need, because this changes stuff like the CDN that is used, and whether or not the css and JavaScript is minified.
+Run gulp for `development|staging|production`. Make sure you pick the right environment for the build you need, because this changes stuff like the CDN that is used, and whether or not the css and JavaScript are minified.
 
 `gulp watch`
 
