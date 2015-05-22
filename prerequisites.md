@@ -19,14 +19,20 @@ export APPLICATION_ENV=development
 # Ruby < 3
 
 Install preferably through RVM.
- 
 
-# Semver
+
+# Homebrew Packages
+``` 
+$ npm install -g gulp
+$ npm install -g browser-sync
+```
+
+# Ruby Packages
 ```
 $ gem install semver
 ```
 
-# Git Flow
+# Homebrew Packages
 ```
 $ brew install git-flow
 ```
