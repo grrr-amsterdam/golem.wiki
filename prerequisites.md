@@ -20,12 +20,15 @@ export APPLICATION_ENV=development
 
 Install preferably through RVM.
 
+# Paths
+Make sure these are in your path:
+`./node_modules/.bin`
+`./vendor/bin`
 
-# Homebrew Packages
-``` 
-$ npm install -g gulp-cli
-$ npm install -g browser-sync
-```
+# Node Packages
+Every site should be self-contained.
+Dependencies should be defined in the site's `package.json`.
+Install with `npm i`.
 
 # Ruby Packages
 ```
