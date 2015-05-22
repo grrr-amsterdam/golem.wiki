@@ -6,7 +6,7 @@ Before you can run Gulp, so have to have `node_modules/.bin` in the $PATH of you
 
 ```export PATH=node_modules/.bin:$PATH```
 
-Now you're all set to run gulp, party on!
+Now you're all set to run Gulp, party on!
 
 _Note: gulp can only be run from the root directory of a project._
 
