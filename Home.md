@@ -16,8 +16,6 @@ See the [Prerequisites](prerequisites) to get started.
 ## During development
 [Using Golem CLI commands](golem-cli-basics)
 
-[SSH](golem-cli-ssh)
-
 ### Versioning
 [Versioning](versioning) with Git
 
