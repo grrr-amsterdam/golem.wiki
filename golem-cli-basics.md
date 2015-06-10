@@ -220,7 +220,7 @@ Generates scaled images.
 ```bash
 g image generateScaled 
 g image generateScaled --template=medium_square
-g image generateScaled --template=picture.png
+g image generateScaled --filename=picture.png
 g image generateScaled --overwrite
 ```
 
