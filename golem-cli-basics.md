@@ -67,6 +67,8 @@ g cdn distribute --since="7 days ago"
 g cdn distribute --since=forever
 ```
 
+See also [Distributing Assets](https://github.com/grrr-amsterdam/golem/wiki/distributing-assets)
+
 ### Checkout
 
 Checkout an existing project. (`checkout` is a poor choice stemming from SVN days)  
