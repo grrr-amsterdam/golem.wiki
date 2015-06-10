@@ -10,13 +10,7 @@ alias g='php ~/Sites/golem/scripts/golem\.php'
 
 The first time you start up Golem it will ask you for some system variables. Just answer honestly and it'll all work out.
 
-You can now execute various Golem commands like this:
-
-```bash
-g cache clear
-g snippet create
-g admin add
-```
+You can now execute various Golem commands.
 
 ## Available commands
 
