@@ -63,6 +63,17 @@ Basically it comes down to:
 Also see:
 http://support.google.com/analytics/bin/answer.py?hl=en&answer=1745216
 
+***
 
 <a name="optimizely"></a>
 # Optimizely
+
+Optimizely is a easy to use testing tool for websites and the support will answer a lot of questions. But her some things I encountered. 
+
+## Installation
+There is a code snippet that you need to include high in the <head> of your website. It needs to load synchronously so don't load it with google tag manager.
+
+If you’re an existing Google Tag Manager user, you may already have pre-configured Universal Analytics tags that fire off pageview calls. If this is the case, [check this out](https://help.optimizely.com/hc/en-us/articles/203189220-Implementing-Optimizely-with-Google-Tag-Manager#ua_gtm)
+
+## No 'Access-Control-Allow-Origin' header is present
+If your site is not using https then you will see an No 'Access-Control-Allow-Origin' header is present error in your console. Don't worry about this, optimizely will work anyway. Or [read this ticket that explains this issue] (https://community.optimizely.com/t5/Using-Optimizely/XMLHttpRequest-cannot-load-app-optimizely/td-p/11639).
