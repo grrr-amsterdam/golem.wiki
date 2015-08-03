@@ -1,5 +1,7 @@
 # Setting up an A/B test #
 
+For information about A/B testing with Optimizely, [go this section](#optimizely).
+
 ## Step 1: Preparing your app ##
 
 * Set a canonical url reference in html
@@ -60,3 +62,7 @@ Basically it comes down to:
 
 Also see:
 http://support.google.com/analytics/bin/answer.py?hl=en&answer=1745216
+
+
+<a name="optimizely"></a>
+# Optimizely
