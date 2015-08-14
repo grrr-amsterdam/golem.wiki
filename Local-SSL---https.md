@@ -63,15 +63,14 @@ If you are confused about all of the protocols, ciphers, prioritization logic, e
 
 For our local development server, we are not going to worry about the protocols/ciphers and just simply add the following options.
 
-`
-#SSL Engine Options:
+
+`#SSL Engine Options:
 <FilesMatch "\.(cgi|shtml|phtml|php)$">
     SSLOptions +StdEnvVars
 </FilesMatch>
 <Directory "/Library/WebServer/CGI-Executables">
     SSLOptions +StdEnvVars
-</Directory>
-`
+</Directory>`
 
 ### Complete Virtual Host
 Last, we need to close the <VirtualHost> directive. Our complete virtual host in the httpd-ssl.conf file should look like this:
