@@ -7,11 +7,11 @@ So, let’s go ahead and create the self-signed certificate.
 
 First off we’ll make a home for the new SSL files. I used /private/etc/apache2/ssl. Go change in to the new directory and run the following command.
 
-`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout localhost.key -out localhost.key.crt`
+`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout localhost.example.com.key -out localhost.example.com.key.crt`
 
 You will be prompted to enter information about your organization, as well as the common name, or fully qualified domain name (FQDN). Be sure that this matches the virtual host (or site) that you are setting up.
 
-Your SSL files are now generated (localhost.key and localhost.key.crt) and you will you use them later in your apache config.
+Your SSL files are now generated (localhost.example.com.key and localhost.example.com.key.crt) and you will you use them later in your apache config.
 
 ## Enable HTTPS in Apache
 
@@ -42,19 +42,18 @@ CustomLog: location of the access log
 ###Enable SSL
 To enable the SSL engine in Apache we simply add set the setting to “on”
 
-`#SSL Engine Switch
-SSLEngine on`
+    #SSL Engine Switch
+    SSLEngine on`
 
 Next, we need to give the location of the SSL files we created.
  
-`#Server Certificate:
-SSLCertificateFile "/private/etc/apache2/ssl/localhost.key.crt"
- 
-#Server Private Key:
-SSLCertificateKeyFile "/private/etc/apache2/ssl/localhost.key"`
+    #Server Certificate:
+    SSLCertificateFile "/private/etc/apache2/ssl/localhost.example.com.key.crt"
+     
+    #Server Private Key:
+    SSLCertificateKeyFile "/private/etc/apache2/ssl/localhost.example.com.key"
 
-
-###SSL Engine Options
+### SSL Engine Options
 There are lots of options that you can (and should if you are setting up a production server) configure for the SSL Engine, including the supported ciphers and the ordering of the ciphers used. If you have been following any recent security news, you have probably heard of the PODDLE security flaw that uses a SSL 3.0 fallback vulnerability. To prevent any risk on a production server you must configure your server to use the latest version of TLS (1.3 as of this writing), and remove the support for teh older SSL version 2.0 and 3.0 protocols.
 
 Protocols and ciphers -- oh my!
@@ -64,61 +63,57 @@ If you are confused about all of the protocols, ciphers, prioritization logic, e
 For our local development server, we are not going to worry about the protocols/ciphers and just simply add the following options.
 
 
-`#SSL Engine Options:
-<FilesMatch "\.(cgi|shtml|phtml|php)$">
-    SSLOptions +StdEnvVars
-</FilesMatch>
-<Directory "/Library/WebServer/CGI-Executables">
-    SSLOptions +StdEnvVars
-</Directory>`
+    #SSL Engine Options:
+    <FilesMatch "\.(cgi|shtml|phtml|php)$">
+        SSLOptions +StdEnvVars
+    </FilesMatch>
 
 ### Complete Virtual Host
-Last, we need to close the <VirtualHost> directive. Our complete virtual host in the httpd-ssl.conf file should look like this:
+Last, we need to make sure that the directory of your sites directory is accessible:
 
-`
-<VirtualHost *:443>
-DocumentRoot "/Users/Ramiro/Sites/nextnature/web"
-ServerName localhost.nextnature.net
-ErrorLog "/private/var/log/apache2/localhost.nextnature.net-error_log"
-CustomLog "/private/var/log/apache2/localhost.nextnature.net-access_log" common
+    <Directory "/Users/{Username}/Sites">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Order allow,deny
+        Allow from all
+        Require all granted
+    </Directory>`
 
-#SSL Engine Switch:
-SSLEngine on
+You can see the complete VirtualHost directive below.
 
-#Server Certificate:
-SSLCertificateFile "/private/etc/apache2/ssl/localhost.nextnature.net.crt"
+    <VirtualHost *:443>
+    DocumentRoot "{/Users/{Username}/Sites/localhost.example}"
+    ServerName "localhost.example"
+    ErrorLog "/private/var/log/apache2/localhost.example.com-error_log"
+    CustomLog "/private/var/log/apache2/localhost.example.com-access_log" common
 
-#Server Private Key:
-SSLCertificateKeyFile "/private/etc/apache2/ssl/localhost.nextnature.net.key"
+    #SSL Engine Switch:
+    SSLEngine on
 
-#SSL Engine Options:
-<FilesMatch "\.(cgi|shtml|phtml|php)$">
-SSLOptions +StdEnvVars
-</FilesMatch>
-<Directory "/Users/Ramiro/Sites">
-    Options Indexes FollowSymLinks
-    AllowOverride All
-    Order allow,deny
-    Allow from all
-    Require all granted
-</Directory>
-</Virtualhost>
-`
+    #Server Certificate:
+    SSLCertificateFile "/private/etc/apache2/ssl/localhost.example.com.key.crt"
 
-Hosts file
+    #Server Private Key:
+    SSLCertificateKeyFile "/private/etc/apache2/ssl/localhost.example.com.key"
+
+    #SSL Engine Options:
+    <FilesMatch "\.(cgi|shtml|phtml|php)$">
+        SSLOptions +StdEnvVars
+    </FilesMatch>
+    <Directory "/Users/Ramiro/Sites">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Order allow,deny
+        Allow from all
+        Require all granted
+    </Directory>
+    </Virtualhost>
+
+##Hosts file
 In case this is a new website, you should also modify your hosts file to direct the domain name to your local Apache web server. If you already had the domain configured in your hosts file, then you can skip this step.
 
-The hosts file is located at: /etc/hosts
 
-Note that the file does not have an extension. Let's open this up in nano.
-
-1
-2
-$ cd /etc
-$ sudo nano hosts
-Then, add a new line for your website. I am using local.example.com.
-
-1
-127.0.0.1    local.example.com
+##Problemshooting and Questions
+This configuration worked for me. If you this configuration is not working for you? Please get in touch with me ;) Ramiro.
 
 
