@@ -113,7 +113,7 @@ You can see the complete VirtualHost directive below.
 In case this is a new website, you should also modify your hosts file to direct the domain name to your local Apache web server. If you already had the domain configured in your hosts file, then you can skip this step.
 
 
-##Problemshooting and Questions
-This configuration worked for me. If you this configuration is not working for you? Please get in touch with me ;) Ramiro.
+##Troubleshooting
+This configuration worked for me. If this configuration is not working for you? Please get in touch with me ;) Ramiro.
 
 
