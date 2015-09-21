@@ -2,17 +2,19 @@
 
 Gulp is a javascript task runner. What this means is that it can do all sorts of handy stuff, such as compiling css and minifying JavaScript. You can view Gulp as a Swiss army knife for the command line.
 
-Before you can run Gulp, so have to have `node_modules/.bin` in the $PATH of your profile. The default shell on OSX is bash, in which case you need to edit `~/.bash_profile` and add the following line:
+## Dependencies
+
+Gulp and it's plugins will be downloaded by `npm`, so you need to have this on your system.
+
+Before you run Gulp, make sure `node_modules/.bin` in the $PATH of your profile. The default shell on OSX is bash, in which case you need to edit `~/.bash_profile` and add the following line:
 
 ```export PATH=node_modules/.bin:$PATH```
 
 Now you're all set to run Gulp, party on!
 
-_Note: gulp can only be run from the root directory of a project._
-
 ## Running Gulp
 
-You can run the default task by running `gulp` in the root of a project.
+You can run the default task by running `gulp` in the *root* of a project.
 
 ### Creating environment specific builds
 
