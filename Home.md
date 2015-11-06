@@ -42,7 +42,7 @@ See the [Prerequisites](prerequisites) to get started.
 
 Synchronizing content (soon)
 
-### E2E tests
+### End-to-End tests
 [E2E testing (garp) projects on Travis CI](E2E-testing-(garp)-projects-on-Travis-CI)
 
 
