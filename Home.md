@@ -42,6 +42,9 @@ See the [Prerequisites](prerequisites) to get started.
 
 Synchronizing content (soon)
 
+### E2E tests
+[E2E testing (garp) projects on Travis CI](E2E-testing-(garp)-projects-on-Travis-CI)
+
 
 ## Data-Driven
 [Setting up an A/B test](ab-test)
