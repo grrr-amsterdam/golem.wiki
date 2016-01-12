@@ -4,6 +4,10 @@ However because of the complexity and time involved in running these tests, e2e 
 
 The testing team at Google has written a good, although somewhat harsh [article](http://googletesting.blogspot.nl/2015/04/just-say-no-to-more-end-to-end-tests.html) on the often broken promises of e2e testing. Their conclusion is that e2e tests should make up around **10% of your total tests**.
 
+## Running tests locally
+
+When writing code and therefore breaking tests, it's useful (necessary) to be able to run the tests locally. For this purpose a shell script (bash) was created. Opening a terminal in your product root folder and executing `bash tests/run-e2e.sh` performs the same steps as what happens on travis. When running this, make sure you are able to connect to the integration database as defined in `db.ini`. What actually happens in this script and on travis in general is explained below.
+
 ## Running tests
 
 The **environment requirements** to execute a test are pretty simple: The tests require CasperJS and PhantomJS. CasperJS can be installed using `npm i -g casperjs`. Locally you can just run this in any old terminal window. For Travis CI it's best to leave this in a `before_install` block in your travis.yml config. NPM and PhantomJS should already be installed on Travis CI. If PhantomJS is not yet available it will be installed as a dependency of CasperJS.
