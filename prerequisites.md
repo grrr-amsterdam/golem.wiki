@@ -1,7 +1,7 @@
 # Golem
 An up to date golem master branch.
 ```
-$ g clone git@github.com:grrr-amsterdam/golem
+$ git clone git@github.com:grrr-amsterdam/golem
 ```
 
 # Alias 'g'
