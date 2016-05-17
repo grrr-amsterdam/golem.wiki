@@ -31,6 +31,7 @@ Make sure these are in your path:
 Every site should be self-contained.
 Dependencies should be defined in the site's `package.json`.
 Install with `npm i`.
+Make sure you’re running Node v4 or later.
 
 # Ruby Packages
 ```
