@@ -9,7 +9,7 @@ This will create the folder *my_fluffy_project* and create a fresh Garp checkout
 
 The repository used will be **git@github.com/grrr-amsterdam/my_fluffy_project** - if this is not what you intended, specify the repo as the second parameter.
 
-Note that new projects get most of their defaults from the [garp_scaffold](https://bitbucket.org/grrr/garp_scaffold) Git repository. Try to keep that folder up-to-date with useful new additions.
+Note that new projects get most of their defaults from the [garp_scaffold](https://github.com/grrr-amsterdam.org/grrr-amsterdam/garp_scaffold) Git repository. Try to keep that folder up-to-date with useful new additions.
 
 Right now Garp is still missing from your project. Add it as a subtree like so:
 ```
