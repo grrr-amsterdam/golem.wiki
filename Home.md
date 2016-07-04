@@ -6,8 +6,7 @@ For code documentation, see the [Garp 3 docs](https://github.com/grrr-amsterdam/
 
 
 ## Before using Golem
-See the [Prerequisites](prerequisites) to get started.
-
+Use our [Docker setup](docker-setup) for Garp 3, or see the [Prerequisites](prerequisites) to get started with a homegrown environment.
 
 ## At project start
 [Quickstart: Starting a project](quickstart)
