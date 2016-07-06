@@ -11,8 +11,8 @@ Make sure Apache / Nginx is not running on your local machine on port `80`.
 The same goes for MySQL if it's running on port `3306` on `localhost`.
 To stop those on a default OSX install:
 ```
-sudo apachectl stop
-mysql.server stop
+$ sudo apachectl stop
+$ mysql.server stop
 ```
 
 ## Starting up the Docker environment
