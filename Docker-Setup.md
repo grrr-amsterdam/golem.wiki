@@ -9,7 +9,7 @@ Make sure the happy little whale is running in your task bar.
 ## Starting up the Docker environment
 * cd into to the project directory.
 * Run `docker-compose up`, which will start up the virtual instances. Or `docker-compose up -d` to run in daemon mode, if you want your command prompt back and don't need full debug info in your terminal.
-* Now you can run the site on http://localhost, or a custom hostname you defined in `/etc/hosts`, pointing to `127.0.0.1`.
+* Now you can run the site on [localhost](http://localhost), or a custom hostname you defined in `/etc/hosts`, pointing to `127.0.0.1`.
 
 ## Troubleshooting
 ### Port in use? Free the ports!
