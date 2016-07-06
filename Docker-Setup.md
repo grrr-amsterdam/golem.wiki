@@ -8,7 +8,7 @@ Make sure the happy little whale is running in your task bar.
 
 ## Free the ports!
 Make sure Apache / Nginx is not running on your local machine on port `80`.
-A `sudo apachectl stop` might be necessary.
+`sudo apachectl stop` might be necessary.
 The same goes for MySQL if it's running on port `3306` on `localhost`.
 
 ## Starting up the Docker environment
