@@ -20,3 +20,9 @@ To stop those on a default OSX install:
 $ sudo apachectl stop
 $ mysql.server stop
 ```
+
+### Old version of the Docker image
+To enforce a pull of the latest used Docker images:
+```
+$ docker-compose pull
+```
