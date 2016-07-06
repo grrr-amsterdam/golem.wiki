@@ -11,6 +11,19 @@ Make sure the happy little whale is running in your task bar.
 * Run `docker-compose up`, which will start up the virtual instances. Or `docker-compose up -d` to run in daemon mode, if you want your command prompt back and don't need full debug info in your terminal.
 * Now you can run the site on [localhost](http://localhost), or a custom hostname you defined in `/etc/hosts`, pointing to `127.0.0.1`.
 
+## Shortcuts
+...... (WIP)
+
+## Booting into the shell
+```
+dock bash
+```
+
+## Running commands on the Docker container
+```
+dock g spawn
+```
+
 ## Troubleshooting
 ### Port in use? Free the ports!
 Make sure Apache / Nginx is not running on your local machine on port `80`.
