@@ -162,28 +162,6 @@ g feature publish
 g feature track harmen-fiddlestick
 g feature finish
 ```
-
-### Figlet
-
-Indispensable tool for generating figlets:
-
-```bash
-$ g figlet display Garp Rules
-  _____      ___      ____
- /  ___||   / _ \\   |  _ \\    ____
-| // __    / //\ \\  | |_| ||  |    \\
-| \\_\ || |  ___  || | .  //   | [] ||
- \____//  |_||  |_|| |_|\_\\   |  __//
-  `---`   `-`   `-`  `-` --`   |_|`-`
-                               `-`
-  ____     _    _     __       _____      _____
- |  _ \\  | || | ||  | ||     |  ___||   / ___//
- | |_| || | || | ||  | ||     | ||__     \___ \\
- | .  //  | \\_/ ||  | ||__   | ||__     /    //
- |_|\_\\   \____//   |____//  |_____||  /____//
- `-` --`    `---`    `----`   `-----`  `-----`
-
-```
  
 ### Folders
 
@@ -215,14 +193,9 @@ g hotfix finish
 
 ### Image
 
+Moved to https://github.com/grrr-amsterdam/garp3/wiki/images
 Generates scaled images.
 
-```bash
-g image generateScaled 
-g image generateScaled --template=medium_square
-g image generateScaled --filename=picture.png
-g image generateScaled --overwrite
-```
 
 ### Log
 
