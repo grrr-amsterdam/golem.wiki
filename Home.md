@@ -1,17 +1,4 @@
 
-### Versioning
-[Versioning](versioning) with Git
-
-[Working with Git subtrees](subtrees) for reusing Garp modifications (and others)
-
-### Frontend
-[Installing dependencies with Bower](installing-dependencies-with-bower)
-
-[Recommended javascript plugins](recommended-javascript-plugins)
-
-[Running tasks with Gulp](running-tasks-with-gulp)
-
-
 ### Backend
 [Composer](composer)
 
