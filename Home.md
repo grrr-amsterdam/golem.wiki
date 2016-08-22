@@ -1,20 +1,9 @@
+You might be thinking _"GOOD LORD IN HEAVEN WHERE DID ALL THE DOCUMENTATION GO?!"_.
 
-### Backend
-[Composer](composer)
+If so, you clearly did not get the memo about this project being deprecated. 
 
-[Installing PHP Unit](installing-php-unit)
+All of Golem's functionality has been moved to the [Garp3](https://github.com/grrr-amsterdam/garp3) repo, which has a gloriously rich wiki full of module documentation, workflow tips, changelogs and other juicy juicy bits of information. 
 
+I'm not sure why you're still here.  
 
-### Syncing and distributing code and assets
-[Distributing assets](distributing-assets)
-
-[Deploying](deploying)
-
-Synchronizing content (soon)
-
-### End-to-End tests
-[E2E testing (garp) projects on Travis CI](E2E-testing-(garp)-projects-on-Travis-CI)
-
-
-## Data-Driven
-[Setting up an A/B test](ab-test)
+[Skedaddle!](https://github.com/grrr-amsterdam/garp3)
