@@ -1,20 +1,3 @@
-# Golem docs
-
-These docs are about workstation based actions around Garp projects.
-
-For code documentation, see the [Garp 3 docs](https://github.com/grrr-amsterdam/garp3/wiki).
-
-
-## Before using Golem
-See our [Docker setup](https://github.com/grrr-amsterdam/garp3/wiki/docker-setup) for Garp 3.
-or see the [Prerequisites](prerequisites) to get started with a homegrown environment.
-
-## At project start
-[Quickstart: Starting a project](quickstart)
-
-
-## During development
-[Using Golem CLI commands](golem-cli-basics)
 
 ### Versioning
 [Versioning](versioning) with Git
